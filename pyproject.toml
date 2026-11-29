@@ -11,7 +11,7 @@ dependencies = [
     "pillow==13.0.0",
     "psycopg[c]==3.3.9",
     "python-dotenv==1.2.4",
-    "redis==8.1.0",
+    "redis==8.2.0",
     "sorl-thumbnail==13.5.0",
     "thefuzz==0.22.1",
     "dj-database-url==3.1.2",
