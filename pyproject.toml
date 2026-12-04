@@ -19,7 +19,7 @@ dependencies = [
     "sentry-sdk[django]==2.75.0",
     "whitenoise[brotli]==6.12.0",
     "django-storages[s3]==1.14.6",
-    "pdfplumber==0.11.10",
+    "pdfplumber==0.11.11",
 ]
 
 [dependency-groups]
