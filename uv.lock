@@ -129,7 +129,7 @@ requires-dist = [
     { name = "psycopg", extras = ["c"], specifier = "==3.3.9" },
     { name = "python-dotenv", specifier = "==1.2.4" },
     { name = "redis", specifier = "==8.2.0" },
-    { name = "sentry-sdk", extras = ["django"], specifier = "==3.0.2" },
+    { name = "sentry-sdk", specifier = "==3.0.2" },
     { name = "sorl-thumbnail", specifier = "==13.5.0" },
     { name = "thefuzz", specifier = "==0.22.1" },
     { name = "whitenoise", extras = ["brotli"], specifier = "==6.12.0" },
