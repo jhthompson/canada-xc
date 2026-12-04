@@ -15,6 +15,7 @@ from pathlib import Path
 
 import dj_database_url
 from dotenv import load_dotenv
+import sentry_sdk
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -23,15 +24,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv()
 
 if os.getenv("SENTRY_URL"):
-    try:
-        import sentry_sdk
-        sentry_sdk.init(
-            dsn=os.getenv("SENTRY_URL"),
-            traces_sample_rate=0.5,
-        )
-    except ImportError:
-        pass
-        
+    sentry_sdk.init(
+        dsn=os.getenv("SENTRY_URL"),
+        traces_sample_rate=0.1,
+        profile_session_sample_rate=0.1,
+        profile_lifecycle="trace",
+    )  
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
