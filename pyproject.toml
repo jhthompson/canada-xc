@@ -9,7 +9,7 @@ dependencies = [
     "django-import-export==4.4.6",
     "django==6.1.4",
     "pillow==13.0.0",
-    "psycopg[c]==3.3.9",
+    "psycopg[c]==3.3.10",
     "python-dotenv==1.2.4",
     "redis==8.2.0",
     "sorl-thumbnail==13.5.0",
